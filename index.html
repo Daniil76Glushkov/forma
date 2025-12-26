@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang ="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      #table {
+        td,
+        th {
+          border: 1px solid black;
+        }
+      }
+    </style>
+    <title>Document</title>
+    </head>
+     <table>
+  
+   <body>
+    <form>
+      <thead>
+        <h1>Coffee blog</h1>
+      </thead>
+      <tbody>
+        <tr>
+          <td><label><b>Название напитка</b></label></td>
+          <td>
+            <input
+              type="text"
+              id="Название"
+              name="title"
+              placeholder="Введите название напитка"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label><b>Сорт кофе</b></label></td>
+          <td>
+            <select name="sort" id="">
+              <option value="Арабика">Арабика</option>
+              <option value="Эсперессо">Эсперессо</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label><b>Крепость обжарки</b></label></td>
+          <td>
+            <label for="strong">
+              <input type="radio" name="strong" value="Крепкая" />Крепкая <br />
+              <input type="radio" name="strong" value="Средняя" />Средняя <br />
+              <input type="radio" name="strong" value="Слабая" />Слабая <br />
+            </label>
+          </td>
+        </tr>
+        <tr>
+          <td><label><b>Изображение</b></label></td>
+          <td>
+            
+            <input
+              type="text"
+              id="Изображение"
+              name="image"
+              placeholder="https://fczerna.ru/news/?NAME=effekt-bodrosti-kofe"
+            
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label><b>Стоимость напитка</b></label></td>
+          <td><input type="text" id="cost" name="cost" placeholder="100" /></td>
+        </tr>
+        <tr>
+          <td><label><b>Описание</b></label></td>
+          <td>
+            <textarea name="description" id="description">
+   Какое утро без кофе?</textarea
+            >
+          </td>
+        </tr>
+
+        <tr>
+          <td></td>
+          <td> <button type="submit"> Отправить </button>  </td>
+        </tr>
+      </tbody>
+    </form>
+    <br />
+    <table id="table">
+      <tr>
+        <th>Изображение</th>
+        <th>Название</th>
+        <th>Сорт</th>
+        <th>Крепость обжарки</th>
+        <th>Стоимость</th>
+        <th>Описание</th>
+      </tr>
+      
+    </table>
+    <script src="https://queen-leksa.github.io/111/script.js"></script>
+   </body>
+</html>
